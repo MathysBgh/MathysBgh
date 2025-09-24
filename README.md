@@ -4,4 +4,4 @@
 <h2 align="center">I'm studying Data Science & AI </h2>
 
 
-📫 How to reach me: mathysbgh@gmail.com
+📫 How to reach me: mathysbgh@gmail.com / mathys.bagnah@student-cs.com
