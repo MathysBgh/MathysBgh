@@ -1,7 +1,26 @@
-## <h1 align="center">Hi there ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif), I'm Mathys Bagnah</h1>
+<h1 align="center">Mathys Bagnah</h1>
 
-<h3 align="center">Currently in Master's degree in AI at CentraleSupélec</h3>
-<h2 align="center">I'm studying Data Science & AI </h2>
+<p align="center">
+  <b>Data Scientist · MSc in Artificial Intelligence @ CentraleSupélec</b><br>
+  Predictive modelling, optimisation and explainable AI for business decisions
+</p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/mathys-bagnah"><img src="https://img.shields.io/badge/LinkedIn-mathys--bagnah-0A66C2?logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:mathysbgh@gmail.com"><img src="https://img.shields.io/badge/Email-mathysbgh%40gmail.com-EA4335?logo=gmail&amp;logoColor=white" alt="Email"></a>
+</p>
 
-📫 How to reach me: mathysbgh@gmail.com / mathys.bagnah@student-cs.com
+<p align="center">
+  🔎 <b>Open to full-time Data Scientist / Data Consultant roles in Paris</b>
+</p>
+
+---
+
+💼 **Latest experience:** Data Scientist – AI for Marketing @ BNP Paribas Personal Finance — loan-purpose prediction to personalise marketing campaigns, Bayesian Marketing Mix Modeling.
+
+### 🛠️ Tech stack
+
+- **ML & deep learning:** scikit-learn · XGBoost · LightGBM · CatBoost · PyTorch · TensorFlow
+- **Statistics & optimisation:** PyMC-Marketing · Statsmodels · Gurobi (MILP) · reinforcement learning
+- **GenAI & explainability:** LangChain · OpenAI API · Transformers · SHAP · Grad-CAM
+- **Data & tools:** Python · SQL · R · pandas · Polars · Spark · Power BI · Git · Docker · Azure
